@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Headshot Studio",
+  "description": "A web app to transform normal photos into professional headshots using multiple AI engines. Features include background removal, outfit changes, background selection, and AI enhancement.",
+  "requestFramePermissions": []
+}
